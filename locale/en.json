@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session move",
+    "description": "Adds “Move to workspace…” to the session menu. Moves a session, its history and its dependent subagent logs to another workspace without losing its title or attachments."
+  }
+}
